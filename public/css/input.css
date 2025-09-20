@@ -1,0 +1,10 @@
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    /* Add your custom styles and configurations here using v4 directives */
+    @theme {
+        colors: {
+            primary: 'blue';
+        }
+    }
